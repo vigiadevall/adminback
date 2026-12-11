@@ -1,5 +1,5 @@
-// Función serverless de Vercel: atiende todas las rutas de adminback.
-// vercel.json reescribe todas las rutas a esta función.
+// Handler serverless, solo si el preset de Vercel es Other.
+// Con "framework": "go" (vercel.json) Vercel ignora este archivo y ejecuta cmd/server.
 package handler
 
 import (

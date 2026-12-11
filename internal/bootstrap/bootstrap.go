@@ -1,6 +1,6 @@
 // Package bootstrap arma adminback para los dos modos de ejecución:
-//   - servidor (cmd/server): Docker o local, proceso de larga duración.
-//   - serverless (api/index.go): función de Vercel, una instancia por arranque en frío.
+//   - servidor (cmd/server): local, Docker y Vercel (preset Go, escucha en PORT).
+//   - serverless (api/index.go): solo si el preset de Vercel es Other.
 package bootstrap
 
 import (

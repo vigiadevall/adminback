@@ -1,4 +1,4 @@
-// Servidor de adminback (local o Docker).
+// Servidor de adminback (local, Docker y Vercel). El preset Go compila este paquete y lo arranca con PORT.
 package main
 
 import (

@@ -1,7 +1,4 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "functions": {
-    "api/index.go": { "maxDuration": 30 }
-  },
-  "rewrites": [{ "source": "/(.*)", "destination": "/api/index" }]
+  "framework": "go"
 }
